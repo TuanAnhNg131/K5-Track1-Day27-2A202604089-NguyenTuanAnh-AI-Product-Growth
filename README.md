@@ -114,6 +114,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 <!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
 
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: L1 (Tỷ lệ kích hoạt nhà xe đối tác), hiện 7,1% (1/14 nhà xe bật trong 14 ngày đầu), đang màu ĐỎ.
+- Luật chạy đầu tiên: Luật 4 (O1), vì tỷ lệ chuyển tổng đài viên trong Khối 2 là 31% vượt ngưỡng 25% xuyên suốt tháng trên quy mô 66.000 phút (~5.500 cuộc/tuần).
+- Tôi sẽ KHÔNG: Không tắt tùy chọn bấm phím chuyển sang tổng đài viên hoặc nâng độ khó để làm đẹp tỷ lệ chuyển.
