@@ -38,7 +38,7 @@ Mỗi cổng đúng **một** chỉ số gác cổng, một ngưỡng có số, 
 
 | Cổng | Chỉ số | Ngưỡng | Bằng chứng | Nếu trượt |
 |---|---|---|---|---|
-| Ngày 30 | O1 · Tỷ lệ chuyển tổng đài viên | ≤ 25% | File log chuyển cuộc gọi (transfer CSV) 4 tuần từ tổng đài SIP và biên bản nghe 20 cuộc gọi lỗi | FIX: rút gọn kịch bản hội thoại về 3 trường bắt buộc và tách riêng nhánh hỏi giờ xe |
+| Ngày 30 | O1 · % cuộc gọi chuyển tổng đài viên | ≤ 25% | File log chuyển cuộc gọi (transfer CSV) 4 tuần từ tổng đài SIP và biên bản nghe 20 cuộc gọi lỗi | FIX: rút gọn kịch bản hội thoại về 3 trường bắt buộc và tách riêng nhánh hỏi giờ xe |
 | Ngày 60 | L1 · Tỷ lệ kích hoạt nhà xe đối tác | ≥ 50% | Danh sách đối chiếu nhà xe nền tảng giới thiệu và báo cáo CDR đạt ≥ 20 cuộc gọi thật trong 14 ngày | PIVOT: chuyển từ tự kích hoạt sang gói kỹ sư cấu hình hotline trực tiếp cho từng nhà xe |
 | Ngày 90 | G2 · Tỷ suất lãi gộp sau chia | ≥ 40% | Bảng đối soát doanh thu chia 50% với nền tảng và hóa đơn thật tháng 3 của STT/LLM/TTS/SIP | KILL: dừng kênh chia doanh thu 50% hiện tại và chuyển sang bán trực tiếp B2B cho nhà xe lớn |
 
